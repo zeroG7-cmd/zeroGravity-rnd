@@ -1,0 +1,13 @@
+COMPONENT: FCONEGY 1500mAh 3S (11.1V) 80C LiPo Battery Pack (XT60)
+====================================================================
+1. FCONEGY 1500mAh 3S 80C Product Specifications Listing:
+   https://www.amazon.com/FCONEGY-Battery-1500mAh-Connector-Quadcopter/dp/B07D3566L7
+
+2. LiPo Battery C-Rating, Internal Resistance & Safe Charging Guide (Oscar Liang):
+   https://oscarliang.com/lipo-battery-guide/
+
+3. Battery University BU-409: Charging Lithium-Ion / LiPo Packs:
+   https://batteryuniversity.com/article/bu-409-charging-lithium-ion
+
+4. RCGroups 3S 1500mAh 80C Discharge & Voltage Sag Bench Reference:
+   https://www.rcgroups.com/forums/showthread.php?2891045-1500mAh-3S-and-4S-LiPo-bench-testing-comparison

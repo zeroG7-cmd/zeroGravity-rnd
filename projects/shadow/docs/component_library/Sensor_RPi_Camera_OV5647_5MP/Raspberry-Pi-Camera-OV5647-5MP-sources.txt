@@ -1,0 +1,7 @@
+COMPONENT: Raspberry Pi Camera Module v1.3 (OmniVision OV5647 5MP Sensor)
+PRIMARY OFFICIAL DATASHEET:
+- OmniVision OV5647 Full Datasheet (ov5647_full.pdf): https://cdn.sparkfun.com/datasheets/Dev/RaspberryPi/ov5647_full.pdf
+- Local Reference File: ov5647_full.pdf
+
+ADDITIONAL OFFICIAL DOCUMENTATION:
+- Raspberry Pi Camera Hardware Specification: https://www.raspberrypi.com/documentation/accessories/camera.html

@@ -1,0 +1,8 @@
+COMPONENT: Slamtec RPLIDAR A2M12 360-Degree Laser Scanner
+PRIMARY OFFICIAL DATASHEET:
+- Slamtec RPLIDAR A2M12 Datasheet v1.0 (LD310): https://bucket-download.slamtec.com/f9600308434014f7416686214c7036d2f52a0818/LD310_SLAMTEC_rplidar_datasheet_A2M12_v1.0_en.pdf
+- Distributor Hosted Mirror (pj2-ld310-slamtec-rplidar-datasheet-a2m12-v1-0-en-2874.pdf): https://www.generationrobots.com/media/pj2-ld310-slamtec-rplidar-datasheet-a2m12-v1-0-en-2874.pdf
+- Local Reference File: pj2-ld310-slamtec-rplidar-datasheet-a2m12-v1-0-en-2874.pdf
+
+ADDITIONAL OFFICIAL DOCUMENTATION:
+- Slamtec RPLIDAR A2 Series Support & User Manuals: https://www.slamtec.com/en/Support#rplidar-a2

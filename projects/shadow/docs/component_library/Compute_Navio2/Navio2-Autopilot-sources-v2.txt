@@ -1,0 +1,39 @@
+========================================================================
+SOURCE & REFERENCE LIST: Emlid Navio2 Autopilot HAT
+========================================================================
+
+1. OFFICIAL PRODUCT DOCUMENTATION (PRIMARY SOURCE)
+   - Emlid Navio2 Documentation Portal (Introduction & Overview)
+     https://docs.emlid.com/navio2/
+
+   - Hardware Setup & Schematics / Pinout
+     https://docs.emlid.com/navio2/hardware-setup/
+     https://docs.emlid.com/navio2/hardware-setup/schematics-and-pinout/
+
+   - Power Supply & Redundancy Architecture
+     https://docs.emlid.com/navio2/hardware-setup/power-supply/
+
+   - ADC (Analog-to-Digital Converter) & Sensor Ports
+     https://docs.emlid.com/navio2/hardware-setup/adc/
+
+   - Developer Documentation (SPI, I2C, UART, RC I/O, Barometer, GNSS, IMU)
+     https://docs.emlid.com/navio2/dev/
+
+   - Raspberry Pi Configuration & Emlid Raspbian Image
+     https://docs.emlid.com/navio2/configuring-raspberry-pi/
+
+2. FLIGHT STACK & HARDWARE INTEGRATION REFERENCES
+   - ArduPilot Navio2 Hardware Overview & Wiring Guide
+     https://ardupilot.org/copter/docs/common-navio2-overview.html
+
+   - PX4 Autopilot Emlid Navio2 Setup Guide
+     https://docs.px4.io/main/en/flight_controller/emlid_navio2.html
+
+3. COMPONENT SUBSYSTEM DATASHEETS (ON-BOARD ICs)
+   - Dual 9-DOF IMUs: InvenSense MPU-9250 & STMicroelectronics LSM9DS1
+   - Barometer: TE Connectivity MS5611-01BA03
+   - GNSS Receiver: u-blox NEO-M8N (GPS/GLONASS/Galileo/BeiDou)
+   - RC I/O Co-Processor: STMicroelectronics STM32F103
+   - ADC: Texas Instruments ADS1115 (16-bit)
+
+========================================================================

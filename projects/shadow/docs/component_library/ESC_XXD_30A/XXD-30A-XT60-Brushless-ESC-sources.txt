@@ -1,0 +1,20 @@
+XXD 30A XT60 Brushless ESC (HW30A Series) - Reference Sources
+================================================================
+
+1. Manufacturer / OEM Series Documentation (Hobbywing SkyWalker / HW30A Reference Architecture)
+   - Hobbywing SkyWalker Series Brushless ESC User Manual (OEM reference for HW30A programming tones, timing, and cutoff parameters):
+     https://www.hobbywing.com/en/uploads/file/20221010/80f23b9f5b920740363b81652f0b0502.pdf
+
+2. Product Specifications & Distributor Listings (XXD 30A / HW30A XT60 Variant)
+   - FlyRobo - XXD HW30A 30A Brushless Motor ESC Technical Specifications & Pinout:
+     https://www.flyrobo.in/xxd-hw30a-30a-brushless-motor-esc-for-airplane-quadcopter
+   - Components101 - 30A Brushless ESC Pinout, Features, Working & Datasheet Overview:
+     https://components101.com/motors/30a-brushless-esc
+   - Robu.in - XXD 30A Brushless ESC with XT60 & 3.5mm Bullet Connectors Datasheet Summary:
+     https://robu.in/product/xxd-30a-brushless-esc-with-xt60-connector/
+
+3. Flight Controller & ArduPilot Integration References
+   - ArduPilot Copter Documentation - ESC Calibration & PWM Output Configuration (MOT_PWM_TYPE):
+     https://ardupilot.org/copter/docs/esc-calibration.html
+   - Emlid Navio2 Documentation - Servo Rail & RC Output Power Isolation Guidelines:
+     https://docs.emlid.com/navio2/hardware-setup/

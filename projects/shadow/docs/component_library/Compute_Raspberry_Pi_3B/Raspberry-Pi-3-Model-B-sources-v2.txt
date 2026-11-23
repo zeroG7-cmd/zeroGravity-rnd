@@ -1,0 +1,8 @@
+COMPONENT: Raspberry Pi 3 Model B / Model B+
+PRIMARY OFFICIAL DATASHEET / PRODUCT BRIEF:
+- Official Raspberry Pi 3 Model B+ Product Brief (RP-008338-DS-2, Oct 2025): https://pip-assets.raspberrypi.com/categories/532-raspberry-pi-3-model-b/documents/RP-008338-DS-2-raspberry-pi-3-b-plus-product-brief.pdf
+
+ADDITIONAL OFFICIAL DOCUMENTATION:
+- Raspberry Pi 3 Model B Product Brief: https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-b-product-brief.pdf
+- Raspberry Pi Hardware Documentation & Schematics: https://www.raspberrypi.com/documentation/computers/raspberry-pi.html
+- Raspberry Pi Product Information Portal (Compliance & Technical Docs): https://pip.raspberrypi.com/categories/532-raspberry-pi-3-model-b

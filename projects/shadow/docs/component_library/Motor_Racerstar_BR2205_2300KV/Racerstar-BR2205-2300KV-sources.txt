@@ -1,0 +1,19 @@
+COMPONENT: Racerstar BR2205 / BR2205S 2300KV Brushless Motor
+====================================================================
+1. GetFPV Product & Specifications Listing (BR2205S 2300KV):
+   https://www.getfpv.com/racerstar-br2205s-2300kv-brushless-motor.html
+
+2. Banggood Factory Product & Spec Listing (BR2205 2300KV):
+   https://uk-m.banggood.com/Racerstar-Racing-Edition-2205-BR2205-2300KV-2-4S-Brushless-Motor-for-220-250-280-RC-Drone-FPV-Racing-p-1086693.html
+
+3. RCGroups Independent Bench Thrust Test & Review (3S/4S, 5-inch & 6-inch Props):
+   https://www.rcgroups.com/forums/showthread.php?2795243-Thrust-test-full-review-of-Racerstar-BR2205S-2300KV-motor-from-Banggood
+
+4. Brushless Motors Parade Technical Summary:
+   https://brushlessmotorsparade.com/brushless-motor/racerstar-br2205-racing-edition-2300kv
+
+5. GrabCAD Community CAD / Mechanical Dimension Reference:
+   https://grabcad.com/library/racerstar-br2205-2300kv-brushless-motor-2
+
+6. Comparable 2205 2300KV Reference Manual (Hobbywing XRotor 2205, for typical Rm & Io):
+   https://www.rcecho.com/hobbywing/hobbywing_manuals/hobbywing-XRotor-2205-2300KV-Motor-manual.pdf
