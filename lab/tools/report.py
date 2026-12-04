@@ -172,7 +172,10 @@ def git_info():
             continue
         try:
             h = subprocess.run(['git', '-C', str(path), 'rev-parse', '--short', 'HEAD'], capture_output=True, text=True, timeout=5).stdout.strip()
-            d = subprocess.run(['git', '-C', str(path), 'status', '--porcelain'], capture_output=True, text=True, timeout=10).stdout
+            d = subprocess.run(['git', '-C', str(path), 'status', '--porcelain', '-uall'], capture_output=True, text=True, timeout=10).stdout
+            # built reports live inside zeroGravity-rnd: building one rewrites its own files,
+            # which isn't code, so don't count lab/reports/TR-* (or the daily logs) as uncommitted code
+            d = '\n'.join(l for l in d.splitlines() if 'lab/reports/TR-' not in l and 'lab/logs/' not in l)
             last = subprocess.run(['git', '-C', str(path), 'log', '-1', '--format=%cI'], capture_output=True, text=True, timeout=5).stdout.strip()
             out[name] = {'commit': h or None, 'dirty': len([l for l in d.splitlines() if l.strip()]), 'last_commit': last}
         except (OSError, subprocess.TimeoutExpired) as e:
