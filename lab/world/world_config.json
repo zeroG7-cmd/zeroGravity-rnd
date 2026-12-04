@@ -1,0 +1,36 @@
+{
+ "payloads": [
+  {
+   "type": "orange_payload",
+   "color": "#ffa860",
+   "role": "deliver",
+   "weight_class": null,
+   "count": 2
+  },
+  {
+   "type": "blue_box",
+   "color": "#67a8ff",
+   "role": "inspect",
+   "weight_class": null,
+   "count": 1
+  },
+  {
+   "type": "green_box",
+   "color": "#5fd38a",
+   "role": "inspect",
+   "weight_class": null,
+   "count": 1
+  },
+  {
+   "type": "purple_box",
+   "color": "#c48cff",
+   "role": "ignore",
+   "weight_class": null,
+   "count": 1
+  }
+ ],
+ "layout": {
+  "shuffle": false
+ },
+ "saved": 1796268139.051912
+}

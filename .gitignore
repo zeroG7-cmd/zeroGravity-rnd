@@ -16,3 +16,9 @@ journal/indexes/entries.json
 journal/archive/**
 journal/summaries/**
 journal/logs/**
+
+# Report pipeline: which experiment is tagging runs right now (machine state, not code)
+lab/experiments/active.json
+
+# Daily logs: personal CPD evidence (commit messages, file names, times), keep off the public repo
+lab/logs/

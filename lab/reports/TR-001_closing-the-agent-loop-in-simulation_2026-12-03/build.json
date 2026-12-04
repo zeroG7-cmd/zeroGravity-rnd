@@ -1,0 +1,57 @@
+{
+ "tr": "TR-001",
+ "title": "Closing the agent loop in simulation",
+ "experiments": [],
+ "episodes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  11,
+  17,
+  18
+ ],
+ "status": "draft",
+ "built": 1796365266.159619,
+ "first_built": 1796295910.808719,
+ "builds": 11,
+ "runs": 12,
+ "success": 3,
+ "rule": "deliver_ok >= 2 and home_ok >= 1",
+ "figures": 5,
+ "pdf": true,
+ "notes": [],
+ "goal": "",
+ "hypothesis": "",
+ "command": "",
+ "causes": [
+  [
+   "PICKUP",
+   "claw grab: no confirmation from payload_carrier.py within 3 s",
+   4
+  ],
+  [
+   "SEARCH",
+   "nothing left to find: the Mind chose SEARCH after every box was picked up or delivered",
+   4
+  ],
+  [
+   "PICKUP",
+   "claw grab: missed 3 times",
+   3
+  ],
+  [
+   "DELIVER",
+   "release: could not get down to the release height",
+   1
+  ]
+ ],
+ "failed_steps": 12,
+ "example": 18,
+ "date_range": "28 Nov 2026 to 03 Dec 2026"
+}

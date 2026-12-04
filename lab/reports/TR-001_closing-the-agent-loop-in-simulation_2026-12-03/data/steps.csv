@@ -1,0 +1,83 @@
+episode,round,skill,ok,duration_s,phase,battery,result
+1,1,SEARCH,True,18.1,FIND,0.9516,"SEARCH done in 18 s, 108 mAh"
+1,2,APPROACH,True,9.3,LOCATED,0.8794,"APPROACH done in 9 s, 51 mAh"
+1,3,PICKUP,True,23.0,OVER,0.8453,"PICKUP done in 23 s, 129 mAh"
+1,4,DELIVER,True,30.5,HOLDING,0.7594,"DELIVER done in 30 s, 179 mAh"
+1,5,SEARCH,True,18.2,FIND,0.6401,"SEARCH done in 18 s, 105 mAh"
+1,6,APPROACH,True,6.7,LOCATED,0.5699,"APPROACH done in 7 s, 40 mAh"
+1,7,PICKUP,True,34.4,OVER,0.5432,"PICKUP done in 34 s, 194 mAh"
+1,8,DELIVER,True,32.5,HOLDING,0.4141,"DELIVER done in 32 s, 188 mAh"
+1,9,HOME,True,30.6,FIND,0.2888,"HOME done in 31 s, 152 mAh"
+2,1,HOME,True,23.9,FIND,0.0663,"HOME done in 24 s, 99 mAh"
+3,1,SEARCH,True,18.6,FIND,0.9491,"SEARCH done in 19 s, 107 mAh"
+3,2,APPROACH,True,6.6,LOCATED,0.8783,"APPROACH done in 7 s, 38 mAh"
+3,3,PICKUP,False,48.4,OVER,0.853,"PICKUP FAILED: claw grab: missed 3 times (last: closed on nothing: claw 3.2 cm sideways and +0.1 cm in height from the knob of payload_orange_1 (Gazebo)) in 48 s, 270 mAh"
+3,4,PICKUP,False,41.3,OVER,0.6725,"PICKUP FAILED: claw grab: missed 3 times (last: closed on nothing: claw 2.8 cm sideways and -0.8 cm in height from the knob of payload_orange_1 (Gazebo)) in 41 s, 231 mAh"
+3,5,PICKUP,False,40.7,OVER,0.5187,"PICKUP FAILED: claw grab: missed 3 times (last: closed on nothing: claw 2.5 cm sideways and -0.3 cm in height from the knob of payload_orange_1 (Gazebo)) in 41 s, 231 mAh"
+3,6,HOME,True,37.5,OVER,0.3648,"HOME done in 37 s, 194 mAh"
+4,1,SEARCH,True,11.3,FIND,0.9222,"SEARCH done in 11 s, 63 mAh"
+4,2,APPROACH,True,9.9,LOCATED,0.8803,"APPROACH done in 10 s, 54 mAh"
+4,3,PICKUP,True,23.1,OVER,0.8439,"PICKUP done in 23 s, 132 mAh"
+4,4,DELIVER,True,30.1,HOLDING,0.7557,"DELIVER done in 30 s, 176 mAh"
+4,5,SEARCH,True,16.6,FIND,0.6386,"SEARCH done in 17 s, 96 mAh"
+4,6,APPROACH,True,6.9,LOCATED,0.5745,"APPROACH done in 7 s, 40 mAh"
+4,7,PICKUP,True,24.0,OVER,0.5478,"PICKUP done in 24 s, 142 mAh"
+4,8,DELIVER,False,45.5,HOLDING,0.4531,"DELIVER FAILED: release: could not get down to the release height in 46 s, 297 mAh"
+4,9,DELIVER,,,HOLDING,0.2553,no outcome recorded
+5,1,SEARCH,True,17.7,FIND,1.0,SEARCH done in 18 s
+5,2,APPROACH,True,6.6,LOCATED,1.0,APPROACH done in 7 s
+5,3,PICKUP,True,36.9,OVER,1.0,PICKUP done in 37 s
+5,4,DELIVER,True,33.5,HOLDING,1.0,DELIVER done in 33 s
+5,5,SEARCH,True,16.9,FIND,1.0,SEARCH done in 17 s
+5,6,APPROACH,True,6.8,LOCATED,1.0,APPROACH done in 7 s
+5,7,PICKUP,False,36.7,OVER,1.0,"PICKUP FAILED: claw grab: no confirmation from payload_carrier.py within 3 s (last event: dropped payload_orange_1; listener process alive: True; newest Shadow pose 0.0 s old; if the event is still ""started"" the attach message never reached it) in 37 s"
+5,8,PICKUP,False,17.8,OVER,1.0,"PICKUP FAILED: claw grab: no confirmation from payload_carrier.py within 3 s (last event: dropped payload_orange_1; listener process alive: True; newest Shadow pose 0.0 s old; if the event is still ""started"" the attach message never reached it) in 18 s"
+5,9,PICKUP,True,15.6,OVER,1.0,PICKUP done in 16 s
+5,10,DELIVER,True,34.4,HOLDING,1.0,DELIVER done in 34 s
+5,11,SEARCH,False,48.0,FIND,1.0,SEARCH FAILED: search: searched the whole area (100% covered) and found no payload that is not already picked up or delivered in 48 s
+5,12,SEARCH,False,51.0,FIND,1.0,SEARCH FAILED: search: searched the whole area (100% covered) and found no payload that is not already picked up or delivered in 51 s
+5,13,SEARCH,,,FIND,1.0,no outcome recorded
+6,1,SEARCH,True,15.3,FIND,1.0,SEARCH done in 15 s
+6,2,APPROACH,True,6.8,LOCATED,1.0,APPROACH done in 7 s
+6,3,PICKUP,True,22.7,OVER,1.0,PICKUP done in 23 s
+6,4,DELIVER,True,31.2,HOLDING,1.0,DELIVER done in 31 s
+6,5,SEARCH,,,FIND,1.0,no outcome recorded
+7,1,SEARCH,True,17.1,FIND,1.0,SEARCH done in 17 s
+7,2,APPROACH,True,6.5,LOCATED,1.0,APPROACH done in 7 s
+7,3,PICKUP,True,36.8,OVER,1.0,PICKUP done in 37 s
+7,4,DELIVER,True,31.8,HOLDING,1.0,DELIVER done in 32 s
+7,5,SEARCH,True,20.5,FIND,1.0,SEARCH done in 21 s
+7,6,APPROACH,True,6.7,LOCATED,1.0,APPROACH done in 7 s
+7,7,PICKUP,True,35.5,OVER,1.0,PICKUP done in 36 s
+7,8,DELIVER,True,33.9,HOLDING,1.0,DELIVER done in 34 s
+7,9,SEARCH,False,47.7,FIND,1.0,SEARCH FAILED: search: searched the whole area (100% covered) and found no payload that is not already picked up or delivered in 48 s
+7,10,SEARCH,False,32.1,FIND,1.0,SEARCH FAILED: search: searched the whole area (100% covered) and found no payload that is not already picked up or delivered in 32 s
+7,11,SEARCH,,,FIND,1.0,no outcome recorded
+8,1,SEARCH,,,FIND,1.0,no outcome recorded
+9,1,SEARCH,True,14.5,FIND,0.9636,"SEARCH done in 15 s, 84 mAh"
+9,2,APPROACH,True,6.7,LOCATED,0.9075,"APPROACH done in 7 s, 38 mAh"
+9,3,PICKUP,True,22.9,OVER,0.8819,"PICKUP done in 23 s, 127 mAh"
+9,4,DELIVER,True,31.5,HOLDING,0.797,"DELIVER done in 32 s, 184 mAh"
+9,5,SEARCH,True,15.3,FIND,0.6747,"SEARCH done in 15 s, 90 mAh"
+9,6,APPROACH,True,9.5,LOCATED,0.6145,"APPROACH done in 10 s, 53 mAh"
+9,7,PICKUP,True,21.6,OVER,0.5792,"PICKUP done in 22 s, 121 mAh"
+9,8,DELIVER,True,32.1,HOLDING,0.4989,"DELIVER done in 32 s, 186 mAh"
+9,9,HOME,True,29.4,FIND,0.3746,"HOME done in 29 s, 144 mAh"
+11,1,SEARCH,True,12.1,FIND,0.949,done
+11,2,APPROACH,True,7.0,LOCATED,0.905,done
+11,3,PICKUP,True,36.2,OVER,0.879,done
+11,4,DELIVER,True,31.5,HOLDING,0.741,done
+11,5,SEARCH,True,16.0,FIND,0.62,done
+11,6,APPROACH,True,6.4,LOCATED,0.556,done
+11,7,PICKUP,False,36.0,OVER,0.53,"claw grab: no confirmation from payload_carrier.py within 3 s (last event: dropped payload_orange_2; listener process alive: True; newest Shadow pose 0.0 s old; if the event is still ""started"" the attach message never reached it)"
+11,8,HOME,True,37.3,OVER,0.398,done
+18,1,SEARCH,True,13.3,FIND,0.951,done
+18,2,APPROACH,True,7.5,LOCATED,0.9,done
+18,3,PICKUP,True,35.8,OVER,0.87,done
+18,4,DELIVER,True,30.6,HOLDING,0.735,done
+18,5,SEARCH,True,13.3,FIND,0.618,done
+18,6,APPROACH,True,6.3,LOCATED,0.562,done
+18,7,PICKUP,False,23.4,OVER,0.539,"claw grab: no confirmation from payload_carrier.py within 3 s (last event: dropped payload_orange_2; listener process alive: True; newest Shadow pose 0.0 s old; if the event is still ""started"" the attach message never reached it)"
+18,8,PICKUP,True,15.1,OVER,0.453,done
+18,9,DELIVER,True,30.7,HOLDING,0.394,done
+18,10,HOME,True,28.1,FIND,0.276,done

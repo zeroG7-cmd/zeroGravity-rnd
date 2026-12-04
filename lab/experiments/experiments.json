@@ -1,0 +1,54 @@
+[
+ {
+  "id": "EXP-001",
+  "category": "Camera",
+  "title": "Does sim-trained YOLO see a real orange box?",
+  "hypothesis": "The sim model finds a real orange box at 1-4 m, but recall drops under real lighting compared with sim.",
+  "why": "If it doesn't transfer, real frames go into the training set before Shadow flies on YOLO outdoors.",
+  "setup": "Shadow's camera on the bench, a 15 cm orange box at 1, 2 and 4 m, indoor and outdoor light.",
+  "measure": "Recall and precision on hand-checked frames, YOLO vs the colour detector.",
+  "status": "PLANNED",
+  "result": "",
+  "created": 1795905066.267738,
+  "updated": 1795905066.267738
+ },
+ {
+  "id": "EXP-002",
+  "category": "Power",
+  "title": "Real hover current vs the battery model's 20 A",
+  "hypothesis": "",
+  "why": "Every endurance number in the sim and the Mind's battery judgement rest on the battery model.",
+  "setup": "",
+  "measure": "Current at hover (A), flight time to 20 % reserve.",
+  "status": "PLANNED",
+  "result": "",
+  "created": 1795905066.267738,
+  "updated": 1795905066.267738
+ },
+ {
+  "id": "EXP-003",
+  "category": "Camera",
+  "title": "Camera-to-detection delay on the Pi",
+  "hypothesis": "",
+  "why": "Search and tracking were tuned with the sim camera's delay; the real one decides how fast Shadow can react.",
+  "setup": "",
+  "measure": "Milliseconds from an event in view to a detection, frames per second.",
+  "status": "PLANNED",
+  "result": "",
+  "created": 1795905066.267738,
+  "updated": 1795905066.267738
+ },
+ {
+  "id": "EXP-004",
+  "category": "Claw",
+  "title": "Servo torque: can the arm hold a payload level?",
+  "hypothesis": "",
+  "why": "The sim arm's joint strength is a guess; the real servos set what the claw can carry.",
+  "setup": "",
+  "measure": "Sag angle with and without a payload, servo current.",
+  "status": "PLANNED",
+  "result": "",
+  "created": 1795905066.267738,
+  "updated": 1795905066.267738
+ }
+]

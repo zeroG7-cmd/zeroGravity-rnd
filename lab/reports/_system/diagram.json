@@ -1,0 +1,13 @@
+{
+ "note": "The diagram at the top of every report's System description. Edit the boxes here when the system changes (and bump VERSION).",
+ "flow": [
+  {"name": "Zero", "sub": "types a command"},
+  {"name": "Language layer", "sub": "local LLM: text to goal"},
+  {"name": "Goal check", "sub": "rules in code: allowed? possible?"},
+  {"name": "Mind", "sub": "learned policy: picks the next skill"},
+  {"name": "Skills", "sub": "search, approach, grab, deliver, home"},
+  {"name": "Simulator", "sub": "ArduPilot SITL + Gazebo"}
+ ],
+ "below": {"name": "Memory", "sub": "every command, decision and result saved (SQLite), plus a video of each run"},
+ "loop": "results go back to the Mind after every step"
+}
